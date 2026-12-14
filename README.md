@@ -40,6 +40,10 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, com base em Campo G
 
   Quando o repositório estiver publicado, adicione o link aqui, por exemplo: [Ver projeto](https://github.com/Marieli07/NOME-DO-REPOSITORIO) -->
 
+Lista Dinâmica em C | https://github.com/Marieli07/Lista_Dinamica_em_C
+Implementação de lista encadeada com alocação dinâmica de memória, com menu de operações como inserção, exclusão, busca e substituição de elementos.
+Tecnologias: C, ponteiros, malloc/free, Valgrind
+
 <!-- Para cada novo projeto, copie o modelo abaixo:
 - **Nome do projeto** — o que ele faz, em uma frase. Tecnologias usadas. [Ver projeto](link)
 
@@ -53,7 +57,7 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, com base em Campo G
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marielivb)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasmin.marieli.vb@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yasmin.mv.barreto@gmail.com)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/mar1_z_)
 
 </div>
