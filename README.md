@@ -39,10 +39,10 @@ Sou estudante de **Análise e Desenvolvimento de Sistemas**, com base em Campo G
 
 
   Quando o repositório estiver publicado, adicione o link aqui, por exemplo: [Ver projeto](https://github.com/Marieli07/NOME-DO-REPOSITORIO) -->
-
-Lista Dinâmica em C | https://github.com/Marieli07/Lista_Dinamica_em_C
-Implementação de lista encadeada com alocação dinâmica de memória, com menu de operações como inserção, exclusão, busca e substituição de elementos.
-Tecnologias: C, ponteiros, malloc/free, Valgrind
+Principais repositórios: 
+   Lista Dinâmica em C | https://github.com/Marieli07/Lista_Dinamica_em_C
+   Implementação de lista encadeada com alocação dinâmica de memória, com menu de operações como inserção, exclusão, busca e substituição     de elementos.
+   Tecnologias: C, ponteiros, malloc/free, Valgrind
 
 <!-- Para cada novo projeto, copie o modelo abaixo:
 - **Nome do projeto** — o que ele faz, em uma frase. Tecnologias usadas. [Ver projeto](link)
